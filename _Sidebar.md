@@ -61,7 +61,7 @@
 [Module Library]: # 'Module Library&#10;Where predefined modules can be found'
 [Play]: # 'Play&#10;Script or instruction that defines the task to be carried out in a server&#10;"Understand Core Components of Ansible - Part 1" _TecMint_'
 [Playbook]: Playbook 'Playbook&#10;YAML document that represents a sequence of scripted actions which apply changes uniformly over a set of hosts'
-[Role]: Roles 'Role&#10;Organize components of playbooks, allowing them to be reused'
+[Role]: Role 'Role&#10;Organize components of playbooks, allowing them to be reused'
 [Task]: # 'Task&#10;A single scripted action in a playbook, equivalent to an ad hoc command'
 [Vault]: # 'Vault&#10;Feature of Ansible that allows you to keep sensitive data such as passwords or keys protected at rest, rather than as plaintext in playbooks or roles&#10;Two types of vaulted content:&#10;  - Vaulted files, where the full file, which can contain Ansible variables or other content, is encrypted.&#10;  - Single encrypted variables, where only specific variables within a normal "variable file" are encrypted.&#10;"Using Vault in playbooks". Ansible documentation. '
 - [Ad hoc command][Ad Hoc] 
