@@ -46,8 +46,6 @@ There are several areas where Ansible can be used in personal projects for learn
 4. Use Ansible Tower to look for files larger than a particular size in a directory.
 5. Debug a system performance problem. 
 
-## Configs
-
 ## Syntax
 Ansible can be used in one of two ways:
 1. Running **ad hoc** commands, that is commands executed in realtime by an administrator working at the terminal, using the [ `ansible` ](#ansible) command.

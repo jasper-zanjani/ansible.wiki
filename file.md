@@ -1,3 +1,6 @@
+[https://www.linuxjournal.com/content/ansible-making-things-happen]: https://www.linuxjournal.com/content/ansible-making-things-happen "Ansible: Making things happen"
+[https://opensource.com/article/19/9/must-know-ansible-modules]: https://opensource.com/article/19/9/must-know-ansible-modules "10 Ansible modules you need to know"
+
 Used for doing file manipulation on the remote system itself. 
 <sup>[linuxjournal.com][https://www.linuxjournal.com/content/ansible-making-things-happen]</sup>
 

@@ -39,10 +39,10 @@
 - [git](git) [?][ansible:git]
 - [lineinfile](lineinfile) [?][ansible:lineinfile]
 - [package](package) [?][ansible:package]
-- [ping](ping) [?][ansible:ping]
+- ping [?][ansible:ping]
 - [raw](raw) [?][ansible:raw]
 - [service](service) [?][ansible:service]
-- [setup](#setup) [?][ansible:setup]
+- setup [?][ansible:setup]
 - [shell](shell) [?][ansible:shell]
 - [template](template)[?][ansible:template]
 

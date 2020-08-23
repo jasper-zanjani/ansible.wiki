@@ -1,3 +1,5 @@
+[https://opensource.com/article/19/9/must-know-ansible-modules]: https://opensource.com/article/19/9/must-know-ansible-modules "10 Ansible modules you need to know"
+
 Platform-agnostic way of pushing text-based configurations to network devices over the **network_cli_connection** plugin <sup>[opensource.com][https://opensource.com/article/19/9/must-know-ansible-modules]</sup>
 ```yaml
 # Set hostname for a switch and exit with a commit message

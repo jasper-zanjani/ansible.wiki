@@ -1,3 +1,5 @@
+[https://opensource.com/article/19/9/must-know-ansible-modules]: https://opensource.com/article/19/9/must-know-ansible-modules "10 Ansible modules you need to know"
+
 Manages lines in a text file, mostly used to ensure a particular line is present or changed in a config. 
 <sup>[opensource.com][https://opensource.com/article/19/9/must-know-ansible-modules]</sup>
 

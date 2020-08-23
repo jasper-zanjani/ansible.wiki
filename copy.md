@@ -1,3 +1,5 @@
+[https://opensource.com/article/19/9/must-know-ansible-modules]: https://opensource.com/article/19/9/must-know-ansible-modules "10 Ansible modules you need to know"
+
 Copy files from the server to nodes (cf. [`file`](#file-module)).
 Useful when updating configuration files.
 

@@ -1,3 +1,5 @@
+[https://opensource.com/article/19/9/must-know-ansible-modules]: https://opensource.com/article/19/9/must-know-ansible-modules "10 Ansible modules you need to know"
+
 ```yaml
 - name: Display all variables/facts known for a host
   debug:
